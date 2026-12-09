@@ -1,0 +1,170 @@
+
+/* ESTILOS GENERALES DE FAMA */
+
+:root {
+  --rosa: #ff5c9a;
+  --violeta: #7952d8;
+  --celeste: #55c6e8;
+  --fondo: #fff4f8;
+  --texto: #343044;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+}
+
+/* TITULOS */
+
+h1 {
+  color: var(--violeta);
+  font-weight: bold;
+}
+
+h2 {
+  color: var(--violeta);
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h5 {
+  color: var(--violeta);
+  font-weight: bold;
+}
+
+/* ENCABEZADOS */
+
+header {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(80, 50, 100, 0.08);
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* FORMULARIOS Y TARJETAS */
+
+.card,
+form {
+  border: none;
+  border-radius: 18px;
+}
+
+.card {
+  background: white;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #e4d8f5;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--rosa);
+  box-shadow: 0 0 0 0.2rem rgba(255, 92, 154, 0.15);
+}
+
+.form-label {
+  font-weight: bold;
+  color: var(--texto);
+}
+
+/* BOTONES */
+
+.btn-primary {
+  background: var(--violeta);
+  border-color: var(--violeta);
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: var(--rosa);
+  border-color: var(--rosa);
+}
+
+.btn-success {
+  border-radius: 8px;
+}
+
+.btn-danger {
+  border-radius: 8px;
+}
+
+.btn-outline-secondary {
+  border-radius: 10px;
+}
+
+/* TABLAS */
+
+.table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.table thead th {
+  background: var(--violeta);
+  color: white;
+  white-space: nowrap;
+}
+
+.table td {
+  background: white;
+}
+
+/* MENSAJES */
+
+.alert {
+  border-radius: 12px;
+}
+
+/* TARJETAS DEL PANEL */
+
+#resumen .card {
+  border-left: 5px solid var(--rosa);
+}
+
+/* ESPACIADO */
+
+main {
+  padding-bottom: 40px;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 576px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 15px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  header div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+}
